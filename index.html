@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veena Jewellers — A Tradition of Trust Since 1999 | Worli Naka, Mumbai</title>
+  <meta name="description" content="Veena Jewellers, Worli Naka Mumbai. A trusted family jewellery shop since 1999 by the Jain family. Gold, Silver, Platinum and Customised jewellery with honest pricing." />
+  <meta name="keywords" content="Veena Jewellers, Worli Naka Mumbai, gold jewellery Mumbai, family jeweller Mumbai, Jain jewellers Worli" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --gold: #C9913D;
+      --gold-light: #E8C47A;
+      --gold-pale: #F5E6C8;
+      --gold-deep: #9A6B1F;
+      --cream: #FBF6ED;
+      --ivory: #F7F1E3;
+      --warm-brown: #5C3D1E;
+      --text-dark: #2C1810;
+      --text-mid: #5C3D1E;
+      --text-soft: #8B7355;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Jost', sans-serif; background: var(--cream); color: var(--text-dark); overflow-x: hidden; }
+
+    /* ── SCROLLBAR ── */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: var(--cream); }
+    ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
+
+    /* ══════════════════════════════
+       NAVIGATION
+    ══════════════════════════════ */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 1rem 3rem;
+      background: rgba(251,246,237,0.95);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(201,145,61,0.2);
+      transition: box-shadow 0.3s;
+    }
+    nav.scrolled { box-shadow: 0 4px 30px rgba(92,61,30,0.12); }
+    .logo { display: flex; align-items: center; gap: 0.85rem; text-decoration: none; }
+    .logo-circle {
+      width: 46px; height: 46px; border-radius: 50%;
+      background: linear-gradient(135deg, #E8C47A, #C9913D, #9A6B1F);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 17px; font-weight: 600; color: white; letter-spacing: -1px;
+      box-shadow: 0 3px 14px rgba(201,145,61,0.45);
+      flex-shrink: 0;
+    }
+    .logo-words { line-height: 1.15; }
+    .logo-name { font-family: 'Cormorant Garamond', serif; font-size: 15px; font-weight: 600; color: var(--text-dark); letter-spacing: 2.5px; text-transform: uppercase; display: block; }
+    .logo-tag { font-size: 9px; color: var(--gold); letter-spacing: 1.5px; text-transform: uppercase; display: block; }
+    .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+    .nav-links a { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--text-mid); text-decoration: none; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta {
+      padding: 0.55rem 1.4rem; border: 1px solid var(--gold); background: transparent;
+      color: var(--gold); font-family: 'Jost', sans-serif;
+      font-size: 10px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer;
+      transition: all 0.25s;
+    }
+    .nav-cta:hover { background: var(--gold); color: white; }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+    .hamburger span { width: 24px; height: 1.5px; background: var(--gold); display: block; transition: all 0.3s; }
+    @media (max-width: 820px) {
+      nav { padding: 1rem 1.5rem; }
+      .nav-links, .nav-cta { display: none; }
+      .hamburger { display: flex; }
+      .mobile-menu {
+        position: fixed; top: 70px; left: 0; right: 0; bottom: 0;
+        background: rgba(251,246,237,0.98); backdrop-filter: blur(12px);
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        gap: 2.5rem; z-index: 999; transform: translateX(100%); transition: transform 0.35s ease;
+      }
+      .mobile-menu.open { transform: translateX(0); }
+      .mobile-menu a { font-size: 1.5rem; font-family: 'Cormorant Garamond', serif; color: var(--text-dark); text-decoration: none; letter-spacing: 2px; }
+      .mobile-menu a:hover { color: var(--gold); }
+    }
+
+    /* ══════════════════════════════
+       HERO
+    ══════════════════════════════ */
+    #hero {
+      min-height: 100vh; position: relative;
+      display: flex; align-items: center; justify-content: center;
+      overflow: hidden; padding: 7rem 2rem 5rem;
+    }
+    .hero-bg {
+      position: absolute; inset: 0; z-index: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 50% 30%, rgba(232,196,122,0.22) 0%, transparent 70%),
+        radial-gradient(ellipse 45% 45% at 15% 80%, rgba(201,145,61,0.12) 0%, transparent 60%),
+        radial-gradient(ellipse 55% 55% at 85% 70%, rgba(154,107,31,0.1) 0%, transparent 60%),
+        linear-gradient(170deg, #FBF6ED 0%, #F5E6C8 50%, #FBF6ED 100%);
+    }
+    #particle-canvas { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+    .hero-ring {
+      position: absolute; border-radius: 50%;
+      border: 1px solid rgba(201,145,61,0.13);
+      animation: ringPulse 10s ease-in-out infinite;
+      z-index: 1;
+    }
+    .hero-ring-1 { width: 700px; height: 700px; top: -180px; right: -120px; }
+    .hero-ring-2 { width: 450px; height: 450px; top: -60px; right: 30px; animation-delay: 2.5s; border-color: rgba(201,145,61,0.08); }
+    .hero-ring-3 { width: 200px; height: 200px; bottom: 120px; left: -60px; animation-delay: 5s; }
+    @keyframes ringPulse { 0%,100%{transform:scale(1);opacity:.5} 50%{transform:scale(1.06);opacity:1} }
+    .hero-content { position: relative; z-index: 2; text-align: center; max-width: 820px; }
+    .hero-badge {
+      display: inline-block; padding: 0.4rem 1.8rem; margin-bottom: 2rem;
+      background: linear-gradient(90deg, rgba(201,145,61,0.1), rgba(232,196,122,0.2), rgba(201,145,61,0.1));
+      border: 1px solid rgba(201,145,61,0.35);
+      font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold-deep);
+      animation: fadeUp 1s ease 0.2s both;
+    }
+    .hero-headline {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(3rem, 7vw, 5.5rem);
+      font-weight: 300; line-height: 1.12; color: var(--text-dark); margin-bottom: 1.5rem;
+      animation: fadeUp 1s ease 0.4s both;
+    }
+    .hero-headline em { font-style: italic; color: var(--gold-deep); }
+    .hero-divider {
+      display: flex; align-items: center; justify-content: center; gap: 1rem; margin-bottom: 2rem;
+      animation: fadeUp 1s ease 0.55s both;
+    }
+    .h-line { width: 70px; height: 1px; background: linear-gradient(90deg, transparent, var(--gold)); }
+    .h-line.r { background: linear-gradient(90deg, var(--gold), transparent); }
+    .h-gem { width: 7px; height: 7px; background: var(--gold); transform: rotate(45deg); }
+    .hero-sub {
+      font-size: 16px; font-weight: 300; color: var(--text-soft); line-height: 1.85;
+      margin-bottom: 3rem; animation: fadeUp 1s ease 0.65s both;
+    }
+    .hero-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; animation: fadeUp 1s ease 0.8s both; }
+    .btn-primary {
+      padding: 1rem 2.8rem;
+      background: linear-gradient(135deg, var(--gold), var(--gold-deep));
+      color: white; border: none; cursor: pointer;
+      font-family: 'Jost', sans-serif; font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+      box-shadow: 0 5px 22px rgba(201,145,61,0.38); transition: all 0.3s;
+    }
+    .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 10px 32px rgba(201,145,61,0.48); }
+    .btn-ghost {
+      padding: 1rem 2.8rem; background: transparent;
+      border: 1px solid var(--gold); color: var(--gold-deep); cursor: pointer;
+      font-family: 'Jost', sans-serif; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; transition: all 0.3s;
+    }
+    .btn-ghost:hover { background: var(--gold-pale); transform: translateY(-2px); }
+    .scroll-hint {
+      position: absolute; bottom: 2.5rem; left: 50%; transform: translateX(-50%); z-index: 2;
+      display: flex; flex-direction: column; align-items: center; gap: 0.5rem;
+      animation: fadeUp 1s ease 1.2s both;
+    }
+    .scroll-hint span { font-size: 9px; letter-spacing: 3px; text-transform: uppercase; color: var(--text-soft); }
+    .scroll-line { width: 1px; height: 44px; background: linear-gradient(to bottom, var(--gold), transparent); animation: scrollDrop 2.2s ease-in-out infinite; }
+    @keyframes scrollDrop {
+      0%{transform:scaleY(0);transform-origin:top} 50%{transform:scaleY(1);transform-origin:top}
+      51%{transform:scaleY(1);transform-origin:bottom} 100%{transform:scaleY(0);transform-origin:bottom}
+    }
+    @keyframes fadeUp { from{opacity:0;transform:translateY(28px)} to{opacity:1;transform:translateY(0)} }
+
+    /* ══════════════════════════════
+       TRUST BAND
+    ══════════════════════════════ */
+    #trust-band {
+      background: linear-gradient(135deg, #4A2509, var(--warm-brown), #3D1E08);
+      padding: 3rem 2rem;
+    }
+    .trust-band-inner { max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 1.5rem 2.5rem; justify-content: center; align-items: center; }
+    .tb-item { text-align: center; }
+    .tb-num { font-family: 'Cormorant Garamond', serif; font-size: 2.8rem; font-weight: 300; color: var(--gold-light); display: block; line-height: 1; }
+    .tb-label { font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: rgba(245,230,200,0.65); display: block; margin-top: 0.3rem; }
+    .tb-sep { width: 1px; height: 55px; background: rgba(201,145,61,0.25); }
+    @media (max-width: 600px) { .tb-sep { display: none; } }
+
+    /* ══════════════════════════════
+       SHARED SECTION STYLES
+    ══════════════════════════════ */
+    section { padding: 5.5rem 2rem; }
+    .container { max-width: 1100px; margin: 0 auto; }
+    .sec-label { font-size: 9px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); display: block; margin-bottom: 0.75rem; }
+    .sec-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+      font-weight: 300; line-height: 1.18; color: var(--text-dark); margin-bottom: 1.5rem;
+    }
+    .sec-title em { font-style: italic; color: var(--gold-deep); }
+    .gold-div { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 2rem; }
+    .gold-div-gem { width: 6px; height: 6px; background: var(--gold); transform: rotate(45deg); }
+    .gold-div-line { width: 50px; height: 1px; background: linear-gradient(90deg, var(--gold), transparent); }
+    .reveal { opacity: 0; transform: translateY(35px); transition: opacity 0.75s ease, transform 0.75s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+
+    /* ══════════════════════════════
+       STORY
+    ══════════════════════════════ */
+    #story { background: var(--ivory); }
+    .story-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 5rem; align-items: center; }
+    @media (max-width: 780px) { .story-grid { grid-template-columns: 1fr; gap: 3rem; } }
+    .story-visual-wrap { position: relative; }
+    .story-frame {
+      width: 100%; aspect-ratio: 3/4; max-width: 380px;
+      background: linear-gradient(145deg, #F5E6C8, #E8C47A, #C9913D, #9A6B1F);
+      position: relative; overflow: hidden;
+      box-shadow: 24px 24px 70px rgba(92,61,30,0.22);
+    }
+    .story-frame-glow {
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 70% 50% at 50% 25%, rgba(255,255,255,0.35) 0%, transparent 70%),
+        linear-gradient(180deg, rgba(255,255,255,0.1) 0%, rgba(92,61,30,0.55) 100%);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .story-frame-inner {
+      text-align: center; color: rgba(255,255,255,0.92);
+      font-family: 'Cormorant Garamond', serif;
+    }
+    .story-frame-inner .big { font-size: 6rem; line-height: 1; }
+    .story-frame-inner .est { font-size: 11px; letter-spacing: 4px; text-transform: uppercase; opacity: 0.8; margin-bottom: 0.3rem; display: block; }
+    .story-frame-inner .year { font-size: 3.5rem; font-weight: 300; display: block; }
+    .story-badge {
+      position: absolute; bottom: -1.2rem; right: -1.2rem;
+      width: 88px; height: 88px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold), var(--gold-deep));
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      color: white; box-shadow: 0 6px 24px rgba(201,145,61,0.45);
+    }
+    .story-badge .bs { font-size: 9px; letter-spacing: 1px; opacity: 0.85; }
+    .story-badge .by { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 600; }
+    .story-quote {
+      font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-style: italic; font-weight: 300;
+      color: var(--gold-deep); border-left: 2px solid var(--gold); padding-left: 1.5rem;
+      margin: 2.2rem 0; line-height: 1.65;
+    }
+    .story-text { font-size: 15px; font-weight: 300; color: var(--text-soft); line-height: 1.95; margin-bottom: 1.2rem; }
+
+    /* TIMELINE */
+    .timeline { position: relative; margin-top: 5rem; }
+    .timeline::before {
+      content: ''; position: absolute; left: 50%; top: 0; bottom: 0; width: 1px;
+      background: linear-gradient(to bottom, transparent, var(--gold) 15%, var(--gold) 85%, transparent);
+    }
+    @media (max-width: 640px) { .timeline::before { left: 18px; } }
+    .tl-item { display: flex; align-items: flex-start; margin-bottom: 3.5rem; }
+    .tl-item:nth-child(even) { flex-direction: row-reverse; }
+    @media (max-width: 640px) { .tl-item, .tl-item:nth-child(even) { flex-direction: row; padding-left: 3.5rem; } }
+    .tl-content {
+      flex: 1; background: white; border: 1px solid rgba(201,145,61,0.15);
+      padding: 1.75rem; position: relative;
+    }
+    .tl-content::before {
+      content: ''; position: absolute; top: 1.6rem; width: 12px; height: 1px; background: var(--gold);
+    }
+    .tl-item:nth-child(odd) .tl-content::before { right: -12px; }
+    .tl-item:nth-child(even) .tl-content::before { left: -12px; }
+    @media (max-width: 640px) { .tl-content::before { left: -12px !important; right: auto !important; } }
+    .tl-year { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; color: var(--gold); font-weight: 300; }
+    .tl-title { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; color: var(--text-dark); margin: 0.3rem 0 0.6rem; }
+    .tl-desc { font-size: 13.5px; font-weight: 300; color: var(--text-soft); line-height: 1.75; }
+    .tl-dot {
+      width: 15px; height: 15px; background: var(--gold); border-radius: 50%;
+      flex-shrink: 0; margin: 1.6rem 0 0; align-self: flex-start;
+      box-shadow: 0 0 0 5px rgba(201,145,61,0.18);
+    }
+    .tl-spacer { flex: 1; }
+
+    /* ══════════════════════════════
+       FAMILY
+    ══════════════════════════════ */
+    #family { background: var(--cream); }
+    .family-intro { text-align: center; max-width: 580px; margin: 0 auto 3.5rem; }
+    .family-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+    @media (max-width: 780px) { .family-grid { grid-template-columns: 1fr; max-width: 380px; margin: 0 auto; } }
+    .family-card {
+      background: white; border: 1px solid rgba(201,145,61,0.15);
+      padding: 2.5rem 2rem 2rem; text-align: center; position: relative;
+      transition: transform 0.35s, box-shadow 0.35s;
+    }
+    .family-card::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+    .family-card:hover { transform: translateY(-5px); box-shadow: 0 14px 45px rgba(201,145,61,0.14); }
+    .family-portrait {
+      width: 120px; height: 120px; border-radius: 50%; margin: 0 auto 1.6rem;
+      background: linear-gradient(135deg, var(--gold-pale), var(--gold-light));
+      border: 3px solid rgba(201,145,61,0.28);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Cormorant Garamond', serif; font-size: 2.8rem; color: var(--gold-deep);
+      position: relative; box-shadow: 0 5px 22px rgba(201,145,61,0.22);
+    }
+    .family-portrait::after {
+      content: ''; position: absolute; inset: -7px;
+      border-radius: 50%; border: 1px solid rgba(201,145,61,0.18);
+    }
+    .family-name { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 400; color: var(--text-dark); margin-bottom: 0.3rem; }
+    .family-role { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 1.1rem; }
+    .family-desc { font-size: 13.5px; font-weight: 300; color: var(--text-soft); line-height: 1.78; }
+    .family-footer-quote { text-align: center; margin-top: 3.5rem; }
+    .family-footer-quote q { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; font-style: italic; color: var(--gold-deep); }
+
+    /* ══════════════════════════════
+       SHOWROOM
+    ══════════════════════════════ */
+    #showroom { background: linear-gradient(180deg, var(--ivory), var(--cream)); }
+    .showroom-intro { max-width: 600px; margin-bottom: 3.5rem; }
+    .showroom-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; grid-template-rows: 280px 280px; gap: 1.5rem; }
+    @media (max-width: 780px) { .showroom-grid { grid-template-columns: 1fr; grid-template-rows: auto; } }
+    .showroom-cell {
+      position: relative; overflow: hidden; cursor: default;
+      transition: transform 0.4s;
+    }
+    .showroom-cell:hover { transform: scale(1.02); }
+    .showroom-cell:hover .sh-overlay { opacity: 1; }
+    .showroom-cell.tall { grid-row: span 2; }
+    .sh-bg {
+      width: 100%; height: 100%; min-height: 220px;
+      display: flex; align-items: center; justify-content: center; font-size: 5rem;
+      position: relative;
+    }
+    .sh-bg-1 { background: linear-gradient(145deg, #F5E6C8, #E8C47A, #C9913D); }
+    .sh-bg-2 { background: linear-gradient(145deg, #E8C47A, #C9913D, #9A6B1F); }
+    .sh-bg-3 { background: linear-gradient(145deg, #9A6B1F, #C9913D, #E8C47A); }
+    .sh-bg-4 { background: linear-gradient(145deg, #C9913D, #9A6B1F, #5C3D1E); }
+    .sh-shimmer {
+      position: absolute; inset: 0;
+      background: linear-gradient(145deg, rgba(255,255,255,0.3) 0%, transparent 45%, rgba(255,255,255,0.1) 100%);
+    }
+    .sh-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(44,24,16,0.75), transparent 60%);
+      opacity: 0; transition: opacity 0.4s;
+      display: flex; align-items: flex-end; padding: 1.5rem;
+    }
+    .sh-overlay-text h4 { font-family: 'Cormorant Garamond', serif; font-size: 1.25rem; font-weight: 300; color: white; }
+    .sh-overlay-text p { font-size: 11px; letter-spacing: 1px; color: rgba(255,255,255,0.65); margin-top: 3px; }
+
+    /* ══════════════════════════════
+       COLLECTIONS
+    ══════════════════════════════ */
+    #collections { background: var(--ivory); }
+    .collections-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.75rem; margin-top: 3rem; }
+    @media (max-width: 780px) { .collections-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 400px) { .collections-grid { grid-template-columns: 1fr; } }
+    .coll-card {
+      background: white; border: 1px solid rgba(201,145,61,0.15);
+      padding: 3rem 1.5rem 2.5rem; text-align: center;
+      position: relative; overflow: hidden; cursor: default; transition: all 0.4s;
+    }
+    .coll-card::after {
+      content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      transform: scaleX(0); transition: transform 0.4s;
+    }
+    .coll-card:hover { transform: translateY(-7px); box-shadow: 0 18px 45px rgba(201,145,61,0.16); }
+    .coll-card:hover::after { transform: scaleX(1); }
+    .coll-card:hover .coll-shine { opacity: 1; }
+    .coll-shine {
+      position: absolute; inset: 0;
+      background: linear-gradient(135deg, transparent 35%, rgba(232,196,122,0.18) 55%, transparent 75%);
+      opacity: 0; transition: opacity 0.4s;
+    }
+    .coll-icon { font-size: 3.2rem; margin-bottom: 1.5rem; display: block; }
+    .coll-name { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; color: var(--text-dark); margin-bottom: 0.5rem; }
+    .coll-tag { font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); }
+    .collections-note { text-align: center; margin-top: 2.5rem; font-size: 13.5px; font-weight: 300; color: var(--text-soft); font-style: italic; line-height: 1.8; }
+
+    /* ══════════════════════════════
+       WHY TRUST US
+    ══════════════════════════════ */
+    #why-us { background: var(--cream); }
+    .trust-quote-hero { text-align: center; max-width: 740px; margin: 0 auto 5rem; }
+    .trust-quote-hero blockquote {
+      font-family: 'Cormorant Garamond', serif; font-size: clamp(1.5rem, 3.5vw, 2.2rem);
+      font-weight: 300; font-style: italic; color: var(--text-dark); line-height: 1.55;
+    }
+    .trust-quote-hero cite { display: block; margin-top: 1.1rem; font-style: normal; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); }
+    .trust-reasons-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+    @media (max-width: 780px) { .trust-reasons-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 500px) { .trust-reasons-grid { grid-template-columns: 1fr; } }
+    .tr-card {
+      padding: 2.2rem; background: white; border: 1px solid rgba(201,145,61,0.12);
+      transition: border-color 0.3s, box-shadow 0.3s;
+    }
+    .tr-card:hover { border-color: rgba(201,145,61,0.38); box-shadow: 0 8px 30px rgba(201,145,61,0.08); }
+    .tr-num {
+      font-family: 'Cormorant Garamond', serif; font-size: 3.5rem; font-weight: 300;
+      color: rgba(201,145,61,0.2); line-height: 1; margin-bottom: 0.6rem;
+    }
+    .tr-title { font-family: 'Cormorant Garamond', serif; font-size: 1.25rem; color: var(--text-dark); margin-bottom: 0.8rem; }
+    .tr-desc { font-size: 13.5px; font-weight: 300; color: var(--text-soft); line-height: 1.78; }
+
+    /* ══════════════════════════════
+       CONTACT
+    ══════════════════════════════ */
+    #contact {
+      background: linear-gradient(145deg, #3D1E08, #5C3D1E, #3D1E08);
+      color: var(--gold-pale);
+    }
+    #contact .sec-title { color: var(--gold-light); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; margin-top: 3.5rem; }
+    @media (max-width: 780px) { .contact-grid { grid-template-columns: 1fr; gap: 3rem; } }
+    .contact-info-list { display: flex; flex-direction: column; gap: 2.2rem; }
+    .ci-label { font-size: 9px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); display: block; margin-bottom: 0.45rem; }
+    .ci-val { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-weight: 300; color: var(--gold-pale); }
+    .ci-val a { color: var(--gold-light); text-decoration: none; transition: color 0.2s; }
+    .ci-val a:hover { color: white; text-decoration: underline; }
+    .whatsapp-link {
+      display: inline-flex; align-items: center; gap: 0.75rem; margin-top: 0.5rem;
+      padding: 0.85rem 1.75rem;
+      background: rgba(37,211,102,0.12); border: 1px solid rgba(37,211,102,0.38);
+      color: #4ADE80; text-decoration: none;
+      font-family: 'Jost', sans-serif; font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+      transition: background 0.25s;
+    }
+    .whatsapp-link:hover { background: rgba(37,211,102,0.22); }
+    .map-btn {
+      display: flex; align-items: center; gap: 1.1rem; margin-top: 1rem;
+      padding: 1.25rem 1.5rem; cursor: pointer;
+      background: rgba(255,255,255,0.05); border: 1px solid rgba(201,145,61,0.22);
+      text-decoration: none; transition: background 0.25s;
+    }
+    .map-btn:hover { background: rgba(255,255,255,0.09); }
+    .map-btn-icon { font-size: 1.6rem; }
+    .map-btn-text .mt1 { font-family: 'Cormorant Garamond', serif; font-size: 1.05rem; color: var(--gold-light); display: block; }
+    .map-btn-text .mt2 { font-size: 11px; color: rgba(245,230,200,0.55); display: block; margin-top: 3px; }
+    .contact-form { display: flex; flex-direction: column; gap: 1.1rem; }
+    .form-heading { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; color: var(--gold-light); margin-bottom: 0.3rem; }
+    .form-sub { font-size: 12.5px; color: rgba(245,230,200,0.5); margin-bottom: 0.5rem; }
+    .contact-form input,
+    .contact-form textarea,
+    .contact-form select {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(201,145,61,0.25); border-radius: 0;
+      padding: 0.9rem 1.2rem; color: var(--gold-pale);
+      font-family: 'Jost', sans-serif; font-size: 14px; font-weight: 300;
+      outline: none; width: 100%; transition: border-color 0.25s;
+      -webkit-appearance: none;
+    }
+    .contact-form input::placeholder,
+    .contact-form textarea::placeholder { color: rgba(245,230,200,0.38); }
+    .contact-form input:focus,
+    .contact-form textarea:focus { border-color: var(--gold); }
+    .contact-form textarea { height: 130px; resize: none; }
+    .btn-gold {
+      padding: 1rem 2rem; background: linear-gradient(135deg, var(--gold), var(--gold-deep));
+      color: white; border: none; cursor: pointer;
+      font-family: 'Jost', sans-serif; font-size: 11px; letter-spacing: 2.5px; text-transform: uppercase;
+      transition: all 0.3s; box-shadow: 0 4px 18px rgba(201,145,61,0.3);
+    }
+    .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(201,145,61,0.45); }
+
+    /* ══════════════════════════════
+       FOOTER
+    ══════════════════════════════ */
+    footer {
+      background: #1A0C05; padding: 3rem 2rem;
+      text-align: center; border-top: 1px solid rgba(201,145,61,0.15);
+    }
+    .footer-logo-circle {
+      width: 52px; height: 52px; border-radius: 50%;
+      background: linear-gradient(135deg, #E8C47A, #C9913D, #9A6B1F);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Cormorant Garamond', serif; font-size: 18px; font-weight: 600; color: white;
+      margin: 0 auto 1.25rem;
+      box-shadow: 0 4px 18px rgba(201,145,61,0.35);
+    }
+    .footer-quote { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; font-style: italic; color: rgba(201,145,61,0.65); margin-bottom: 1.5rem; }
+    .footer-links { display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap; margin-bottom: 1.5rem; }
+    .footer-links a { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: rgba(201,145,61,0.5); text-decoration: none; transition: color 0.2s; }
+    .footer-links a:hover { color: var(--gold); }
+    .footer-copy { font-size: 12px; color: rgba(201,145,61,0.35); letter-spacing: 0.5px; line-height: 1.8; }
+    .footer-copy span { color: rgba(201,145,61,0.6); }
+
+    /* ══════════════════════════════
+       BACK TO TOP
+    ══════════════════════════════ */
+    #back-top {
+      position: fixed; bottom: 2rem; right: 2rem; z-index: 500;
+      width: 46px; height: 46px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-deep));
+      border: none; cursor: pointer; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      color: white; font-size: 1.1rem;
+      box-shadow: 0 4px 18px rgba(201,145,61,0.4);
+      opacity: 0; transform: translateY(20px); transition: all 0.3s;
+    }
+    #back-top.visible { opacity: 1; transform: translateY(0); }
+    #back-top:hover { transform: translateY(-3px); }
+
+    /* TOAST NOTIFICATION */
+    #toast {
+      position: fixed; bottom: 5rem; left: 50%; transform: translateX(-50%) translateY(20px);
+      background: linear-gradient(135deg, var(--gold), var(--gold-deep));
+      color: white; padding: 0.85rem 2rem; font-size: 13px; letter-spacing: 0.5px;
+      border-radius: 0; box-shadow: 0 6px 24px rgba(201,145,61,0.4);
+      opacity: 0; transition: all 0.3s; pointer-events: none; z-index: 2000;
+      white-space: nowrap;
+    }
+    #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body>
+
+<!-- MOBILE MENU OVERLAY -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" onclick="closeMobile()">Home</a>
+  <a href="#story" onclick="closeMobile()">Our Story</a>
+  <a href="#family" onclick="closeMobile()">Our Family</a>
+  <a href="#collections" onclick="closeMobile()">Collections</a>
+  <a href="#why-us" onclick="closeMobile()">Why Us</a>
+  <a href="#contact" onclick="closeMobile()">Visit Us</a>
+</div>
+
+<!-- ════════════════════════════════
+     NAVIGATION
+════════════════════════════════ -->
+<nav id="mainNav">
+  <a class="logo" href="#home">
+    <div class="logo-circle">VJ</div>
+    <div class="logo-words">
+      <span class="logo-name">Veena Jewellers</span>
+      <span class="logo-tag">A Tradition of Trust Since 1999</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#story">Our Story</a></li>
+    <li><a href="#family">Family</a></li>
+    <li><a href="#collections">Collections</a></li>
+    <li><a href="#why-us">Why Us</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Visit Us</button>
+  <div class="hamburger" id="hamburger" onclick="toggleMobile()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ════════════════════════════════
+     HERO
+════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <canvas id="particle-canvas"></canvas>
+  <div class="hero-ring hero-ring-1"></div>
+  <div class="hero-ring hero-ring-2"></div>
+  <div class="hero-ring hero-ring-3"></div>
+  <div class="hero-content">
+    <div class="hero-badge">✦ &nbsp; Worli Naka, Mumbai &nbsp;·&nbsp; Est. 1999 &nbsp; ✦</div>
+    <h1 class="hero-headline">
+      From a <em>Small Shop</em><br>to a Family of<br>Generations.
+    </h1>
+    <div class="hero-divider">
+      <div class="h-line"></div>
+      <div class="h-gem"></div>
+      <div class="h-line r"></div>
+    </div>
+    <p class="hero-sub">
+      A tradition of trust, warmth, and craftsmanship since 1999.<br>
+      Where every customer walks in as a guest and leaves as family.
+    </p>
+    <div class="hero-buttons">
+      <button class="btn-primary" onclick="document.getElementById('story').scrollIntoView({behavior:'smooth'})">
+        Our Heritage
+      </button>
+      <button class="btn-ghost" onclick="document.getElementById('collections').scrollIntoView({behavior:'smooth'})">
+        Our Collections
+      </button>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════
+     TRUST BAND
+════════════════════════════════ -->
+<div id="trust-band">
+  <div class="trust-band-inner">
+    <div class="tb-item">
+      <span class="tb-num">25+</span>
+      <span class="tb-label">Years of Trust</span>
+    </div>
+    <div class="tb-sep"></div>
+    <div class="tb-item">
+      <span class="tb-num">1000+</span>
+      <span class="tb-label">Happy Families</span>
+    </div>
+    <div class="tb-sep"></div>
+    <div class="tb-item">
+      <span class="tb-num">3</span>
+      <span class="tb-label">Generations Served</span>
+    </div>
+    <div class="tb-sep"></div>
+    <div class="tb-item">
+      <span class="tb-num">100%</span>
+      <span class="tb-label">Honest Pricing</span>
+    </div>
+    <div class="tb-sep"></div>
+    <div class="tb-item">
+      <span class="tb-num">♦</span>
+      <span class="tb-label">Certified Quality</span>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════
+     OUR STORY
+════════════════════════════════ -->
+<section id="story">
+  <div class="container">
+    <div class="story-grid">
+      <div class="story-visual-wrap reveal">
+        <div class="story-frame">
+          <div class="story-frame-glow">
+            <div class="story-frame-inner">
+              <span class="big">✦</span>
+              <span class="est">Est.</span>
+              <span class="year">1999</span>
+            </div>
+          </div>
+        </div>
+        <div class="story-badge">
+          <span class="bs">Since</span>
+          <span class="by">1999</span>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-1">
+        <span class="sec-label">Our Heritage</span>
+        <h2 class="sec-title">A Shop Built on<br><em>Honesty & Heart</em></h2>
+        <div class="gold-div">
+          <div class="gold-div-gem"></div>
+          <div class="gold-div-line"></div>
+        </div>
+        <blockquote class="story-quote">
+          "We never built only a jewellery shop.<br>
+          We built relationships that lasted generations."
+        </blockquote>
+        <p class="story-text">In 1999, Manikchandji Jain opened a small jewellery shop at Worli Naka in Mumbai. He had no grand plan to build an empire. He simply believed in one thing — honesty.</p>
+        <p class="story-text">Word spread not through advertisements, but through trust. One family told another. Brides came back with their daughters. Customers became friends, and friends became family.</p>
+        <p class="story-text">Today, his legacy is proudly carried forward by his sons — Jitendra Jain and Nitin Jain — who continue the same tradition of warmth, transparency, and genuine care that their father instilled over a lifetime.</p>
+      </div>
+    </div>
+
+    <!-- TIMELINE -->
+    <div class="timeline reveal" style="max-width: 800px; margin: 5rem auto 0;">
+      <div class="tl-item">
+        <div class="tl-content">
+          <div class="tl-year">1999</div>
+          <div class="tl-title">The Beginning</div>
+          <div class="tl-desc">Manikchandji Jain opens a small, honest jewellery shop at Worli Naka, Mumbai — with a heart full of craftsmanship and a commitment to fair pricing above all else.</div>
+        </div>
+        <div class="tl-dot"></div>
+        <div class="tl-spacer"></div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-spacer"></div>
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <div class="tl-year">2005</div>
+          <div class="tl-title">Word Spreads</div>
+          <div class="tl-desc">Without a single advertisement, the shop becomes known across Worli for honest dealings, personal touch, and warm hospitality. Regulars begin bringing their entire families.</div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-content">
+          <div class="tl-year">2010</div>
+          <div class="tl-title">The Next Generation</div>
+          <div class="tl-desc">Jitendra and Nitin Jain join the family business, carrying their father's values forward while bringing new expertise, craftsmanship, and warm energy to the showroom.</div>
+        </div>
+        <div class="tl-dot"></div>
+        <div class="tl-spacer"></div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-spacer"></div>
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <div class="tl-year">Today</div>
+          <div class="tl-title">A Living Legacy</div>
+          <div class="tl-desc">25+ years on, Veena Jewellers stands as a beloved heritage institution at Worli Naka — not just a shop, but a place where relationships outlast transactions, always.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════
+     MEET THE FAMILY
+════════════════════════════════ -->
+<section id="family">
+  <div class="container">
+    <div class="family-intro reveal">
+      <span class="sec-label">Meet the Family</span>
+      <h2 class="sec-title" style="text-align:center;">The Hearts Behind<br><em>Veena Jewellers</em></h2>
+      <p style="font-size:14.5px;color:var(--text-soft);font-weight:300;line-height:1.85;text-align:center;margin-top:1rem;">
+        Three generations of dedication, craftsmanship, and an unshakeable love for the art of jewellery.
+      </p>
+    </div>
+    <div class="family-grid">
+      <div class="family-card reveal reveal-delay-1">
+        <div class="family-portrait">M</div>
+        <div class="family-name">Manikchandji Jain</div>
+        <div class="family-role">Founder &amp; Visionary</div>
+        <div class="family-desc">The man who started it all in 1999 with a single belief — that honest work and warm relationships build something no advertisement ever can. His values live in every piece we craft.</div>
+      </div>
+      <div class="family-card reveal reveal-delay-2">
+        <div class="family-portrait">J</div>
+        <div class="family-name">Jitendra Jain</div>
+        <div class="family-role">Director · Master Craftsman</div>
+        <div class="family-desc">Carrying his father's legacy with immense pride, Jitendra brings decades of expertise in jewellery design and an unwavering eye for quality that ensures every piece is perfect.</div>
+      </div>
+      <div class="family-card reveal reveal-delay-3">
+        <div class="family-portrait">N</div>
+        <div class="family-name">Nitin Jain</div>
+        <div class="family-role">Director · Customer Heart</div>
+        <div class="family-desc">The warm face of Veena Jewellers, Nitin is known for making every customer feel genuinely cared for — listening to their vision and turning it into something truly beautiful.</div>
+      </div>
+    </div>
+    <div class="family-footer-quote reveal">
+      <q>A family that creates for families.</q>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════
+     SHOWROOM
+════════════════════════════════ -->
+<section id="showroom">
+  <div class="container">
+    <div class="showroom-intro reveal">
+      <span class="sec-label">The Showroom</span>
+      <h2 class="sec-title">Step Into Our<br><em>Golden World</em></h2>
+      <p style="font-size:14.5px;color:var(--text-soft);font-weight:300;line-height:1.9;">
+        The warmth of our showroom at Worli Naka is something you have to feel. Warm lights, glittering displays, and a family that genuinely welcomes you.
+      </p>
+    </div>
+    <div class="showroom-grid reveal">
+      <div class="showroom-cell tall">
+        <div class="sh-bg sh-bg-1" style="height:100%;font-size:6rem;">
+          💍
+          <div class="sh-shimmer"></div>
+        </div>
+        <div class="sh-overlay">
+          <div class="sh-overlay-text">
+            <h4>The Gold Collection</h4>
+            <p>Fine craftsmanship, warmly lit</p>
+          </div>
+        </div>
+      </div>
+      <div class="showroom-cell">
+        <div class="sh-bg sh-bg-2" style="height:100%;">
+          ✨
+          <div class="sh-shimmer"></div>
+        </div>
+        <div class="sh-overlay">
+          <div class="sh-overlay-text">
+            <h4>Showroom Warmth</h4>
+            <p>Where trust meets beauty</p>
+          </div>
+        </div>
+      </div>
+      <div class="showroom-cell">
+        <div class="sh-bg sh-bg-3" style="height:100%;">
+          🪙
+          <div class="sh-shimmer"></div>
+        </div>
+        <div class="sh-overlay">
+          <div class="sh-overlay-text">
+            <h4>Silver &amp; Platinum</h4>
+            <p>Timeless elegance</p>
+          </div>
+        </div>
+      </div>
+      <div class="showroom-cell">
+        <div class="sh-bg sh-bg-4" style="height:100%;">
+          👑
+          <div class="sh-shimmer"></div>
+        </div>
+        <div class="sh-overlay">
+          <div class="sh-overlay-text">
+            <h4>25 Years of Excellence</h4>
+            <p>Heritage &amp; craftsmanship</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════
+     COLLECTIONS
+════════════════════════════════ -->
+<section id="collections">
+  <div class="container">
+    <div style="max-width:560px;" class="reveal">
+      <span class="sec-label">Our Collections</span>
+      <h2 class="sec-title">Jewellery for Every<br><em>Cherished Moment</em></h2>
+      <p style="font-size:14.5px;color:var(--text-soft);font-weight:300;line-height:1.9;">
+        From everyday elegance to once-in-a-lifetime bridal wear, each piece is crafted with honesty, care, and timeless artistry.
+      </p>
+    </div>
+    <div class="collections-grid">
+      <div class="coll-card reveal reveal-delay-1">
+        <div class="coll-shine"></div>
+        <span class="coll-icon">💛</span>
+        <div class="coll-name">Gold Jewellery</div>
+        <div class="coll-tag">Traditional · Modern · Bridal</div>
+      </div>
+      <div class="coll-card reveal reveal-delay-2">
+        <div class="coll-shine"></div>
+        <span class="coll-icon">🤍</span>
+        <div class="coll-name">Silver Jewellery</div>
+        <div class="coll-tag">Elegant · Everyday · Classic</div>
+      </div>
+      <div class="coll-card reveal reveal-delay-3">
+        <div class="coll-shine"></div>
+        <span class="coll-icon">💎</span>
+        <div class="coll-name">Platinum Jewellery</div>
+        <div class="coll-tag">Premium · Timeless · Pure</div>
+      </div>
+      <div class="coll-card reveal">
+        <div class="coll-shine"></div>
+        <span class="coll-icon">✦</span>
+        <div class="coll-name">Customised Jewellery</div>
+        <div class="coll-tag">Your Vision · Our Craft</div>
+      </div>
+    </div>
+    <p class="collections-note reveal">
+      All jewellery is crafted with certified materials and fully transparent pricing.<br>
+      Visit our showroom or contact us to discuss your vision.
+    </p>
+  </div>
+</section>
+
+<!-- ════════════════════════════════
+     WHY TRUST US
+════════════════════════════════ -->
+<section id="why-us">
+  <div class="container">
+    <div class="trust-quote-hero reveal">
+      <blockquote>
+        "We may not be the biggest jewellery brand in Mumbai.<br>
+        But every customer who walks in becomes family."
+      </blockquote>
+      <cite>— The Jain Family, Veena Jewellers</cite>
+    </div>
+    <div style="text-align:center;margin-bottom:3.5rem;" class="reveal">
+      <span class="sec-label">Why People Trust Us</span>
+      <h2 class="sec-title">Built on <em>Values,</em><br>Sustained by <em>Relationships</em></h2>
+    </div>
+    <div class="trust-reasons-grid">
+      <div class="tr-card reveal reveal-delay-1">
+        <div class="tr-num">01</div>
+        <div class="tr-title">Honest Pricing</div>
+        <div class="tr-desc">No hidden charges, no inflated rates. We believe the right price builds more lasting trust than the best discount ever could.</div>
+      </div>
+      <div class="tr-card reveal reveal-delay-2">
+        <div class="tr-num">02</div>
+        <div class="tr-title">Personal Relationships</div>
+        <div class="tr-desc">We remember your name, your family, your taste. Every visit to Veena Jewellers feels like coming home.</div>
+      </div>
+      <div class="tr-card reveal reveal-delay-3">
+        <div class="tr-num">03</div>
+        <div class="tr-title">Generational Loyalty</div>
+        <div class="tr-desc">Grandparents who shopped with us now bring their grandchildren. That is the trust we have earned over 25 years.</div>
+      </div>
+      <div class="tr-card reveal reveal-delay-1">
+        <div class="tr-num">04</div>
+        <div class="tr-title">Genuine Guidance</div>
+        <div class="tr-desc">We will tell you what truly suits you and your budget — honestly, the way a caring family member always would.</div>
+      </div>
+      <div class="tr-card reveal reveal-delay-2">
+        <div class="tr-num">05</div>
+        <div class="tr-title">Certified Quality</div>
+        <div class="tr-desc">Every piece meets the highest standards of purity and craftsmanship. Your trust is our greatest responsibility.</div>
+      </div>
+      <div class="tr-card reveal reveal-delay-3">
+        <div class="tr-num">06</div>
+        <div class="tr-title">Warm Atmosphere</div>
+        <div class="tr-desc">Our showroom is designed to feel like a warm, welcoming home — never a cold, impersonal corporate store.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════
+     CONTACT
+════════════════════════════════ -->
+<section id="contact">
+  <div class="container">
+    <div class="reveal">
+      <span class="sec-label">Find Us</span>
+      <h2 class="sec-title">Come Visit Us at<br><em>Worli Naka</em></h2>
+      <p style="font-size:14.5px;color:rgba(245,230,200,0.65);font-weight:300;line-height:1.9;max-width:480px;margin-top:0.5rem;">
+        We would love to welcome you to our showroom. Bring your dreams — we will help you find the perfect piece.
+      </p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info-list reveal">
+        <div>
+          <span class="ci-label">Address</span>
+          <div class="ci-val">Veena Jewellers<br>Worli Naka, Mumbai</div>
+        </div>
+        <div>
+          <span class="ci-label">Nitin Jain</span>
+          <div class="ci-val"><a href="tel:+919930072187">+91 99300 72187</a></div>
+        </div>
+        <div>
+          <span class="ci-label">Jitendra Jain</span>
+          <div class="ci-val"><a href="tel:+919892632458">+91 98926 32458</a></div>
+        </div>
+        <div>
+          <span class="ci-label">Email</span>
+          <div class="ci-val"><a href="mailto:veenajewellers@gmail.com">veenajewellers@gmail.com</a></div>
+        </div>
+        <div>
+          <span class="ci-label">Store Hours</span>
+          <div class="ci-val" style="font-size:1rem;">
+            Mon – Sat &nbsp;10:00 AM – 8:00 PM<br>
+            Sunday &nbsp;&nbsp;&nbsp;&nbsp;11:00 AM – 6:00 PM
+          </div>
+        </div>
+        <div>
+          <a class="whatsapp-link" href="https://wa.me/919930072187" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            Chat on WhatsApp
+          </a>
+        </div>
+        <a class="map-btn" href="https://maps.google.com/?q=Worli+Naka+Mumbai" target="_blank" rel="noopener">
+          <span class="map-btn-icon">📍</span>
+          <div class="map-btn-text">
+            <span class="mt1">Worli Naka, Mumbai</span>
+            <span class="mt2">Open in Google Maps →</span>
+          </div>
+        </a>
+      </div>
+      <div class="contact-form reveal reveal-delay-1">
+        <div class="form-heading">Send us a message</div>
+        <p class="form-sub">We will get back to you warmly, as family always does.</p>
+        <input type="text" id="cf-name" placeholder="Your Name" autocomplete="name" />
+        <input type="tel" id="cf-phone" placeholder="Your Phone Number" autocomplete="tel" />
+        <input type="email" id="cf-email" placeholder="Your Email (optional)" autocomplete="email" />
+        <textarea id="cf-msg" placeholder="Tell us what you are looking for — a wedding set, a gift, something special..."></textarea>
+        <button class="btn-gold" onclick="submitForm()">Send Message &nbsp;✦</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════
+     FOOTER
+════════════════════════════════ -->
+<footer>
+  <div class="footer-logo-circle">VJ</div>
+  <div class="footer-quote">"Where gold meets trust, and customers become family."</div>
+  <div class="footer-links">
+    <a href="#home">Home</a>
+    <a href="#story">Our Story</a>
+    <a href="#family">Family</a>
+    <a href="#collections">Collections</a>
+    <a href="#why-us">Why Us</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="footer-copy">
+    © 2025 <span>Veena Jewellers</span> &nbsp;·&nbsp; Worli Naka, Mumbai &nbsp;·&nbsp; Est. 1999<br>
+    Crafted with love by the Jain Family &nbsp;✦
+  </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button id="back-top" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<!-- TOAST -->
+<div id="toast"></div>
+
+<!-- ════════════════════════════════
+     JAVASCRIPT
+════════════════════════════════ -->
+<script>
+// ── MOBILE MENU ──────────────────
+function toggleMobile(){
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+function closeMobile(){
+  document.getElementById('mobileMenu').classList.remove('open');
+}
+
+// ── NAV SCROLL EFFECT ────────────
+window.addEventListener('scroll', function(){
+  const nav = document.getElementById('mainNav');
+  if(window.scrollY > 80) nav.classList.add('scrolled');
+  else nav.classList.remove('scrolled');
+
+  const btn = document.getElementById('back-top');
+  if(window.scrollY > 600) btn.classList.add('visible');
+  else btn.classList.remove('visible');
+}, {passive: true});
+
+// ── SCROLL REVEAL ────────────────
+const revealEls = document.querySelectorAll('.reveal');
+const revealObserver = new IntersectionObserver(function(entries){
+  entries.forEach(function(entry){
+    if(entry.isIntersecting) entry.target.classList.add('visible');
+  });
+}, {threshold: 0.1});
+revealEls.forEach(function(el){ revealObserver.observe(el); });
+
+// ── CONTACT FORM ─────────────────
+function submitForm(){
+  const name = document.getElementById('cf-name').value.trim();
+  const phone = document.getElementById('cf-phone').value.trim();
+  const msg = document.getElementById('cf-msg').value.trim();
+  if(!name || !phone){
+    showToast('Please enter your name and phone number.');
+    return;
+  }
+  // Build mailto link
+  const subject = 'Enquiry from ' + name + ' — Veena Jewellers Website';
+  const body = 'Name: ' + name + '\nPhone: ' + phone + '\n\nMessage:\n' + msg;
+  window.location.href = 'mailto:veenajewellers@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  showToast('Opening your email app... ✦');
+  document.getElementById('cf-name').value = '';
+  document.getElementById('cf-phone').value = '';
+  document.getElementById('cf-email').value = '';
+  document.getElementById('cf-msg').value = '';
+}
+
+function showToast(msg){
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(function(){ t.classList.remove('show'); }, 3500);
+}
+
+// ── GOLD PARTICLE SYSTEM ─────────
+(function(){
+  const canvas = document.getElementById('particle-canvas');
+  const ctx = canvas.getContext('2d');
+  let W, H, particles = [];
+
+  function resize(){
+    const hero = document.getElementById('hero');
+    W = canvas.width = hero.offsetWidth;
+    H = canvas.height = hero.offsetHeight;
+  }
+  resize();
+  window.addEventListener('resize', resize, {passive: true});
+
+  function mkParticle(){
+    return {
+      x: Math.random() * W,
+      y: H + Math.random() * 20,
+      size: Math.random() * 2.8 + 0.6,
+      vx: (Math.random() - 0.5) * 0.5,
+      vy: -(Math.random() * 0.7 + 0.25),
+      alpha: Math.random() * 0.55 + 0.2,
+      life: 0,
+      maxLife: Math.random() * 280 + 120
+    };
+  }
+
+  for(var i = 0; i < 70; i++){
+    var p = mkParticle();
+    p.y = Math.random() * H;
+    p.life = Math.random() * p.maxLife;
+    particles.push(p);
+  }
+
+  function draw(){
+    ctx.clearRect(0, 0, W, H);
+    for(var i = 0; i < particles.length; i++){
+      var p = particles[i];
+      var fade = p.alpha * (1 - p.life / p.maxLife);
+      ctx.save();
+      ctx.globalAlpha = fade;
+      ctx.translate(p.x, p.y);
+      ctx.rotate(Math.PI / 4);
+      ctx.fillStyle = '#C9913D';
+      var s = p.size;
+      ctx.fillRect(-s / 2, -s / 2, s, s);
+      ctx.restore();
+      p.x += p.vx;
+      p.y += p.vy;
+      p.life++;
+      if(p.life >= p.maxLife || p.y < -10){
+        particles[i] = mkParticle();
+      }
+    }
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+</script>
+</body>
+</html>
